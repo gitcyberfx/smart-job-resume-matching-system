@@ -1,0 +1,1 @@
+We are seeking a Python Developer with experience in Python, REST API development, FastAPI, SQL, Git, Docker, AWS and communication. Experience with NLP or machine learning is an advantage. The candidate will collaborate with product teams and build reliable backend services.
